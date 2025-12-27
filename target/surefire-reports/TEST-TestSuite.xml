@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="192.923" tests="18" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject/target/test-classes:/Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject/target/classes:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-java/4.35.0/selenium-java-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-api/4.35.0/selenium-api-4.35.0.jar:/Users/rammi/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.35.0/selenium-chrome-driver-4.35.0.jar:/Users/rammi/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.35.0/selenium-chromium-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-json/4.35.0/selenium-json-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.35.0/selenium-manager-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v137/4.35.0/selenium-devtools-v137-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v138/4.35.0/selenium-devtools-v138-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v139/4.35.0/selenium-devtools-v139-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.35.0/selenium-edge-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.35.0/selenium-firefox-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-http/4.35.0/selenium-http-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.35.0/selenium-ie-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.35.0/selenium-remote-driver-4.35.0.jar:/Users/rammi/.m2/repository/com/google/guava/guava/33.4.8-jre/guava-33.4.8-jre.jar:/Users/rammi/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/rammi/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/rammi/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-api/1.53.0/opentelemetry-api-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-context/1.53.0/opentelemetry-context-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-common/1.53.0/opentelemetry-common-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.53.0/opentelemetry-exporter-logging-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.53.0/opentelemetry-sdk-common-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.53.0/opentelemetry-sdk-extension-autoconfigure-spi-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.53.0/opentelemetry-sdk-extension-autoconfigure-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.53.0/opentelemetry-sdk-trace-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.53.0/opentelemetry-sdk-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.53.0/opentelemetry-sdk-metrics-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.53.0/opentelemetry-sdk-logs-1.53.0.jar:/Users/rammi/.m2/repository/net/bytebuddy/byte-buddy/1.17.6/byte-buddy-1.17.6.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-os/4.35.0/selenium-os-4.35.0.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-exec/1.5.0/commons-exec-1.5.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.35.0/selenium-safari-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-support/4.35.0/selenium-support-4.35.0.jar:/Users/rammi/.m2/repository/org/testng/testng/7.11.0/testng-7.11.0.jar:/Users/rammi/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/rammi/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/Users/rammi/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/rammi/.m2/repository/io/github/bonigarcia/webdrivermanager/5.9.2/webdrivermanager-5.9.2.jar:/Users/rammi/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/Users/rammi/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java/3.4.0/docker-java-3.4.0.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java-core/3.4.0/docker-java-core-3.4.0.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java-api/3.4.0/docker-java-api-3.4.0.jar:/Users/rammi/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/rammi/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/rammi/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/rammi/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.4.0/docker-java-transport-httpclient5-3.4.0.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java-transport/3.4.0/docker-java-transport-3.4.0.jar:/Users/rammi/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/rammi/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-lang3/3.15.0/commons-lang3-3.15.0.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-compress/1.26.2/commons-compress-1.26.2.jar:/Users/rammi/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/rammi/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/rammi/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/rammi/.m2/repository/org/apache/poi/poi/5.4.1/poi-5.4.1.jar:/Users/rammi/.m2/repository/commons-codec/commons-codec/1.18.0/commons-codec-1.18.0.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar:/Users/rammi/.m2/repository/com/zaxxer/SparseBitSet/1.3/SparseBitSet-1.3.jar:/Users/rammi/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/Users/rammi/.m2/repository/org/apache/poi/poi-ooxml/5.4.1/poi-ooxml-5.4.1.jar:/Users/rammi/.m2/repository/org/apache/poi/poi-ooxml-lite/5.4.1/poi-ooxml-lite-5.4.1.jar:/Users/rammi/.m2/repository/org/apache/xmlbeans/xmlbeans/5.3.0/xmlbeans-5.3.0.jar:/Users/rammi/.m2/repository/com/github/virtuald/curvesapi/1.08/curvesapi-1.08.jar:/Users/rammi/.m2/repository/org/apache/poi/openxml4j/1.0-beta/openxml4j-1.0-beta.jar:/Users/rammi/.m2/repository/dom4j/dom4j/1.6.1/dom4j-1.6.1.jar:/Users/rammi/.m2/repository/xml-apis/xml-apis/1.0.b2/xml-apis-1.0.b2.jar:/Users/rammi/.m2/repository/log4j/log4j/1.2.8/log4j-1.2.8.jar:/Users/rammi/.m2/repository/org/apache/poi/poi-ooxml-schemas/4.1.2/poi-ooxml-schemas-4.1.2.jar:/Users/rammi/.m2/repository/org/apache/poi/poi-scratchpad/5.4.1/poi-scratchpad-5.4.1.jar:/Users/rammi/.m2/repository/org/apache/logging/log4j/log4j-core/2.24.3/log4j-core-2.24.3.jar:/Users/rammi/.m2/repository/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar:/Users/rammi/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/rammi/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:/Users/rammi/.m2/repository/com/relevantcodes/extentreports/2.41.2/extentreports-2.41.2.jar:/Users/rammi/.m2/repository/org/jsoup/jsoup/1.8.3/jsoup-1.8.3.jar:/Users/rammi/.m2/repository/org/xerial/sqlite-jdbc/3.8.11.1/sqlite-jdbc-3.8.11.1.jar:/Users/rammi/.m2/repository/org/freemarker/freemarker/2.3.23/freemarker-2.3.23.jar:/Users/rammi/.m2/repository/org/mongodb/mongodb-driver/3.0.4/mongodb-driver-3.0.4.jar:/Users/rammi/.m2/repository/org/mongodb/bson/3.0.4/bson-3.0.4.jar:/Users/rammi/.m2/repository/org/mongodb/mongodb-driver-core/3.0.4/mongodb-driver-core-3.0.4.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="America/Toronto"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CA"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk@17/17.0.17/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject/target/surefire/surefirebooter-20251226164145287_3.jar /Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject/target/surefire 2025-12-26T16-41-43_959-jvmRun1 surefire-20251226164145287_1tmp surefire_0-20251226164145287_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject/target/test-classes:/Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject/target/classes:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-java/4.35.0/selenium-java-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-api/4.35.0/selenium-api-4.35.0.jar:/Users/rammi/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.35.0/selenium-chrome-driver-4.35.0.jar:/Users/rammi/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.35.0/selenium-chromium-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-json/4.35.0/selenium-json-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.35.0/selenium-manager-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v137/4.35.0/selenium-devtools-v137-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v138/4.35.0/selenium-devtools-v138-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v139/4.35.0/selenium-devtools-v139-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.35.0/selenium-edge-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.35.0/selenium-firefox-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-http/4.35.0/selenium-http-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.35.0/selenium-ie-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.35.0/selenium-remote-driver-4.35.0.jar:/Users/rammi/.m2/repository/com/google/guava/guava/33.4.8-jre/guava-33.4.8-jre.jar:/Users/rammi/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/rammi/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/rammi/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-api/1.53.0/opentelemetry-api-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-context/1.53.0/opentelemetry-context-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-common/1.53.0/opentelemetry-common-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.53.0/opentelemetry-exporter-logging-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.53.0/opentelemetry-sdk-common-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.53.0/opentelemetry-sdk-extension-autoconfigure-spi-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.53.0/opentelemetry-sdk-extension-autoconfigure-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.53.0/opentelemetry-sdk-trace-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.53.0/opentelemetry-sdk-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.53.0/opentelemetry-sdk-metrics-1.53.0.jar:/Users/rammi/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.53.0/opentelemetry-sdk-logs-1.53.0.jar:/Users/rammi/.m2/repository/net/bytebuddy/byte-buddy/1.17.6/byte-buddy-1.17.6.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-os/4.35.0/selenium-os-4.35.0.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-exec/1.5.0/commons-exec-1.5.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.35.0/selenium-safari-driver-4.35.0.jar:/Users/rammi/.m2/repository/org/seleniumhq/selenium/selenium-support/4.35.0/selenium-support-4.35.0.jar:/Users/rammi/.m2/repository/org/testng/testng/7.11.0/testng-7.11.0.jar:/Users/rammi/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/rammi/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/Users/rammi/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/rammi/.m2/repository/io/github/bonigarcia/webdrivermanager/5.9.2/webdrivermanager-5.9.2.jar:/Users/rammi/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/Users/rammi/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java/3.4.0/docker-java-3.4.0.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java-core/3.4.0/docker-java-core-3.4.0.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java-api/3.4.0/docker-java-api-3.4.0.jar:/Users/rammi/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/rammi/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/rammi/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/rammi/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.4.0/docker-java-transport-httpclient5-3.4.0.jar:/Users/rammi/.m2/repository/com/github/docker-java/docker-java-transport/3.4.0/docker-java-transport-3.4.0.jar:/Users/rammi/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/rammi/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-lang3/3.15.0/commons-lang3-3.15.0.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-compress/1.26.2/commons-compress-1.26.2.jar:/Users/rammi/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/rammi/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/rammi/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/rammi/.m2/repository/org/apache/poi/poi/5.4.1/poi-5.4.1.jar:/Users/rammi/.m2/repository/commons-codec/commons-codec/1.18.0/commons-codec-1.18.0.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar:/Users/rammi/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar:/Users/rammi/.m2/repository/com/zaxxer/SparseBitSet/1.3/SparseBitSet-1.3.jar:/Users/rammi/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/Users/rammi/.m2/repository/org/apache/poi/poi-ooxml/5.4.1/poi-ooxml-5.4.1.jar:/Users/rammi/.m2/repository/org/apache/poi/poi-ooxml-lite/5.4.1/poi-ooxml-lite-5.4.1.jar:/Users/rammi/.m2/repository/org/apache/xmlbeans/xmlbeans/5.3.0/xmlbeans-5.3.0.jar:/Users/rammi/.m2/repository/com/github/virtuald/curvesapi/1.08/curvesapi-1.08.jar:/Users/rammi/.m2/repository/org/apache/poi/openxml4j/1.0-beta/openxml4j-1.0-beta.jar:/Users/rammi/.m2/repository/dom4j/dom4j/1.6.1/dom4j-1.6.1.jar:/Users/rammi/.m2/repository/xml-apis/xml-apis/1.0.b2/xml-apis-1.0.b2.jar:/Users/rammi/.m2/repository/log4j/log4j/1.2.8/log4j-1.2.8.jar:/Users/rammi/.m2/repository/org/apache/poi/poi-ooxml-schemas/4.1.2/poi-ooxml-schemas-4.1.2.jar:/Users/rammi/.m2/repository/org/apache/poi/poi-scratchpad/5.4.1/poi-scratchpad-5.4.1.jar:/Users/rammi/.m2/repository/org/apache/logging/log4j/log4j-core/2.24.3/log4j-core-2.24.3.jar:/Users/rammi/.m2/repository/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar:/Users/rammi/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/rammi/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:/Users/rammi/.m2/repository/com/relevantcodes/extentreports/2.41.2/extentreports-2.41.2.jar:/Users/rammi/.m2/repository/org/jsoup/jsoup/1.8.3/jsoup-1.8.3.jar:/Users/rammi/.m2/repository/org/xerial/sqlite-jdbc/3.8.11.1/sqlite-jdbc-3.8.11.1.jar:/Users/rammi/.m2/repository/org/freemarker/freemarker/2.3.23/freemarker-2.3.23.jar:/Users/rammi/.m2/repository/org/mongodb/mongodb-driver/3.0.4/mongodb-driver-3.0.4.jar:/Users/rammi/.m2/repository/org/mongodb/bson/3.0.4/bson-3.0.4.jar:/Users/rammi/.m2/repository/org/mongodb/mongodb-driver-core/3.0.4/mongodb-driver-core-3.0.4.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/rammi"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk@17/17.0.17/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject/target/surefire/surefirebooter-20251226164145287_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="17.0.17+0"/>
+    <property name="user.name" value="rammi"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.6.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/rammi/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/gp/60r3yyx95hs755257kh5gn980000gn/T/"/>
+    <property name="java.version" value="17.0.17"/>
+    <property name="user.dir" value="/Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="webdriver.gecko.driver" value="/Users/rammi/Desktop/QA/Selenium_Workspace/MyMavenProject/CRMMavenProject/drivers/geckodriver"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/rammi/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="17.0.17+0"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="loginPageTitleTest" classname="com.crm.qa.testcases.LoginPageTest" time="0.007">
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="crmLogoImageTest" classname="com.crm.qa.testcases.LoginPageTest" time="0.027"/>
+  <testcase name="loginTest" classname="com.crm.qa.testcases.LoginPageTest" time="1.106">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (e2d43d17-3b8c-44ff-838c-15922a3cc1d2)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (e2d43d17-3b8c-44ff-838c-15922a3cc1d2)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (e2d43d17-3b8c-44ff-838c-15922a3cc1d2)] -> xpath: //input[@type='submit']]
+]]></system-out>
+  </testcase>
+  <testcase name="getHomePageTitle" classname="com.crm.qa.testcases.HomePageTest" time="0.002">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (2714e072-6364-41a1-bec7-2e71ebd95fb7)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (2714e072-6364-41a1-bec7-2e71ebd95fb7)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (2714e072-6364-41a1-bec7-2e71ebd95fb7)] -> xpath: //input[@type='submit']]
+]]></system-out>
+  </testcase>
+  <testcase name="verifyUserNameTest" classname="com.crm.qa.testcases.HomePageTest" time="0.006">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (85c9c63d-36ff-4a03-be7d-26313208b738)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (85c9c63d-36ff-4a03-be7d-26313208b738)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (85c9c63d-36ff-4a03-be7d-26313208b738)] -> xpath: //input[@type='submit']]
+]]></system-out>
+  </testcase>
+  <testcase name="verifyContactsPage" classname="com.crm.qa.testcases.HomePageTest" time="1.64">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (5b4a8f64-314a-4b5e-b478-f05de1159fe7)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (5b4a8f64-314a-4b5e-b478-f05de1159fe7)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (5b4a8f64-314a-4b5e-b478-f05de1159fe7)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (5b4a8f64-314a-4b5e-b478-f05de1159fe7)] -> xpath: //a[contains(text(),'Contacts')]]
+Clicked on: [[FirefoxDriver: firefox on mac (5b4a8f64-314a-4b5e-b478-f05de1159fe7)] -> xpath: //a[contains(text(),'Contacts')]]
+]]></system-out>
+  </testcase>
+  <testcase name="verifyDealsPage" classname="com.crm.qa.testcases.HomePageTest" time="1.777">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (744c9290-cd09-4a03-9999-49d4e5d0816e)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (744c9290-cd09-4a03-9999-49d4e5d0816e)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (744c9290-cd09-4a03-9999-49d4e5d0816e)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (744c9290-cd09-4a03-9999-49d4e5d0816e)] -> xpath: //a[contains(text(),'Deals')]]
+Clicked on: [[FirefoxDriver: firefox on mac (744c9290-cd09-4a03-9999-49d4e5d0816e)] -> xpath: //a[contains(text(),'Deals')]]
+]]></system-out>
+  </testcase>
+  <testcase name="verifyTasksPage" classname="com.crm.qa.testcases.HomePageTest" time="1.8">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (a78ce028-57a8-44eb-a7cf-61f2760cd89f)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (a78ce028-57a8-44eb-a7cf-61f2760cd89f)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (a78ce028-57a8-44eb-a7cf-61f2760cd89f)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (a78ce028-57a8-44eb-a7cf-61f2760cd89f)] -> xpath: //a[contains(text(),'Tasks')]]
+Clicked on: [[FirefoxDriver: firefox on mac (a78ce028-57a8-44eb-a7cf-61f2760cd89f)] -> xpath: //a[contains(text(),'Tasks')]]
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCasesPage" classname="com.crm.qa.testcases.HomePageTest" time="1.934">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (a4179d08-7ef4-4254-b6aa-9b189e2cb41e)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (a4179d08-7ef4-4254-b6aa-9b189e2cb41e)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (a4179d08-7ef4-4254-b6aa-9b189e2cb41e)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (a4179d08-7ef4-4254-b6aa-9b189e2cb41e)] -> xpath: //a[contains(text(),'Cases')]]
+Clicked on: [[FirefoxDriver: firefox on mac (a4179d08-7ef4-4254-b6aa-9b189e2cb41e)] -> xpath: //a[contains(text(),'Cases')]]
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCallPage" classname="com.crm.qa.testcases.HomePageTest" time="2.309">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (d6747431-8b6d-445e-9133-b9c6f5fa0c9b)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (d6747431-8b6d-445e-9133-b9c6f5fa0c9b)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (d6747431-8b6d-445e-9133-b9c6f5fa0c9b)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (d6747431-8b6d-445e-9133-b9c6f5fa0c9b)] -> xpath: //a[contains(text(),'Call')]]
+Clicked on: [[FirefoxDriver: firefox on mac (d6747431-8b6d-445e-9133-b9c6f5fa0c9b)] -> xpath: //a[contains(text(),'Call')]]
+]]></system-out>
+  </testcase>
+  <testcase name="verifyContactsPageLabel" classname="com.crm.qa.testcases.ContactsPageTest" time="0.007">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (2e94fffe-2abb-4502-b150-63f61806c249)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (2e94fffe-2abb-4502-b150-63f61806c249)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (2e94fffe-2abb-4502-b150-63f61806c249)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (2e94fffe-2abb-4502-b150-63f61806c249)] -> xpath: //a[contains(text(),'Contacts')]]
+Clicked on: [[FirefoxDriver: firefox on mac (2e94fffe-2abb-4502-b150-63f61806c249)] -> xpath: //a[contains(text(),'Contacts')]]
+]]></system-out>
+  </testcase>
+  <testcase name="selectSingleContactsTest" classname="com.crm.qa.testcases.ContactsPageTest" time="0.066">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (752ec924-a454-4e9e-bf58-4890f4589a2b)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (752ec924-a454-4e9e-bf58-4890f4589a2b)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (752ec924-a454-4e9e-bf58-4890f4589a2b)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (752ec924-a454-4e9e-bf58-4890f4589a2b)] -> xpath: //a[contains(text(),'Contacts')]]
+Clicked on: [[FirefoxDriver: firefox on mac (752ec924-a454-4e9e-bf58-4890f4589a2b)] -> xpath: //a[contains(text(),'Contacts')]]
+Trying to click on: [[FirefoxDriver: firefox on mac (752ec924-a454-4e9e-bf58-4890f4589a2b)] -> xpath: //a[text()='Nishan Singh']//parent::td[@class='datalistrow']//preceding-sibling::td[@class='datalistrow']//input[@name='contact_id']]
+Clicked on: [[FirefoxDriver: firefox on mac (752ec924-a454-4e9e-bf58-4890f4589a2b)] -> xpath: //a[text()='Nishan Singh']//parent::td[@class='datalistrow']//preceding-sibling::td[@class='datalistrow']//input[@name='contact_id']]
+]]></system-out>
+  </testcase>
+  <testcase name="selectMultipleContactsTest" classname="com.crm.qa.testcases.ContactsPageTest" time="0.125">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (09b1caa5-24d6-4281-b6fe-89b694e3c6ed)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (09b1caa5-24d6-4281-b6fe-89b694e3c6ed)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (09b1caa5-24d6-4281-b6fe-89b694e3c6ed)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (09b1caa5-24d6-4281-b6fe-89b694e3c6ed)] -> xpath: //a[contains(text(),'Contacts')]]
+Clicked on: [[FirefoxDriver: firefox on mac (09b1caa5-24d6-4281-b6fe-89b694e3c6ed)] -> xpath: //a[contains(text(),'Contacts')]]
+Trying to click on: [[FirefoxDriver: firefox on mac (09b1caa5-24d6-4281-b6fe-89b694e3c6ed)] -> xpath: //a[text()='Raman Sandhu']//parent::td[@class='datalistrow']//preceding-sibling::td[@class='datalistrow']//input[@name='contact_id']]
+Clicked on: [[FirefoxDriver: firefox on mac (09b1caa5-24d6-4281-b6fe-89b694e3c6ed)] -> xpath: //a[text()='Raman Sandhu']//parent::td[@class='datalistrow']//preceding-sibling::td[@class='datalistrow']//input[@name='contact_id']]
+Trying to click on: [[FirefoxDriver: firefox on mac (09b1caa5-24d6-4281-b6fe-89b694e3c6ed)] -> xpath: //a[text()='Nishan Singh']//parent::td[@class='datalistrow']//preceding-sibling::td[@class='datalistrow']//input[@name='contact_id']]
+Clicked on: [[FirefoxDriver: firefox on mac (09b1caa5-24d6-4281-b6fe-89b694e3c6ed)] -> xpath: //a[text()='Nishan Singh']//parent::td[@class='datalistrow']//preceding-sibling::td[@class='datalistrow']//input[@name='contact_id']]
+]]></system-out>
+  </testcase>
+  <testcase name="validateCreateNewContact[Mr., Raman, Sandhu, The Hair Matrix](1)" classname="com.crm.qa.testcases.ContactsPageTest" time="3.022">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> xpath: //a[contains(text(),'Contacts')]]
+Clicked on: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> xpath: //a[contains(text(),'Contacts')]]
+Trying to click on: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> xpath: //a[contains(text(),'New Contact')]]
+Clicked on: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> xpath: //a[contains(text(),'New Contact')]]
+Trying to click on: [[[[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Mr."]]
+Clicked on: [[[[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Mr."]]
+Sending keys: Raman to element: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> id: first_name]
+Sending keys: Sandhu to element: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> id: surname]
+Sending keys: The Hair Matrix to element: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> name: client_lookup]
+Trying to click on: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> xpath: //input[@type='submit' and @value='Save']]
+Clicked on: [[FirefoxDriver: firefox on mac (3d5a5bf1-a2aa-4992-87f2-3bb347d88030)] -> xpath: //input[@type='submit' and @value='Save']]
+]]></system-out>
+  </testcase>
+  <testcase name="validateCreateNewContact[Mrs., Sandeep, Thind, The Hair Matrix](2)" classname="com.crm.qa.testcases.ContactsPageTest" time="2.707">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> xpath: //a[contains(text(),'Contacts')]]
+Clicked on: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> xpath: //a[contains(text(),'Contacts')]]
+Trying to click on: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> xpath: //a[contains(text(),'New Contact')]]
+Clicked on: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> xpath: //a[contains(text(),'New Contact')]]
+Trying to click on: [[[[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Mrs."]]
+Clicked on: [[[[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Mrs."]]
+Sending keys: Sandeep to element: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> id: first_name]
+Sending keys: Thind to element: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> id: surname]
+Sending keys: The Hair Matrix to element: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> name: client_lookup]
+Trying to click on: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> xpath: //input[@type='submit' and @value='Save']]
+Clicked on: [[FirefoxDriver: firefox on mac (65a77d86-f8fc-4b26-9aa2-49f9a341bcd8)] -> xpath: //input[@type='submit' and @value='Save']]
+]]></system-out>
+  </testcase>
+  <testcase name="validateCreateNewContact[Mr., Nishan, Singh, Sure Security](3)" classname="com.crm.qa.testcases.ContactsPageTest" time="2.53">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> xpath: //a[contains(text(),'Contacts')]]
+Clicked on: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> xpath: //a[contains(text(),'Contacts')]]
+Trying to click on: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> xpath: //a[contains(text(),'New Contact')]]
+Clicked on: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> xpath: //a[contains(text(),'New Contact')]]
+Trying to click on: [[[[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Mr."]]
+Clicked on: [[[[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Mr."]]
+Sending keys: Nishan to element: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> id: first_name]
+Sending keys: Singh to element: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> id: surname]
+Sending keys: Sure Security to element: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> name: client_lookup]
+Trying to click on: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> xpath: //input[@type='submit' and @value='Save']]
+Clicked on: [[FirefoxDriver: firefox on mac (8aae3241-3fb1-46eb-95d2-896195a14418)] -> xpath: //input[@type='submit' and @value='Save']]
+]]></system-out>
+  </testcase>
+  <testcase name="validateCreateNewContact[Dr., Seva, Singh, Punjab](4)" classname="com.crm.qa.testcases.ContactsPageTest" time="2.837">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> xpath: //a[contains(text(),'Contacts')]]
+Clicked on: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> xpath: //a[contains(text(),'Contacts')]]
+Trying to click on: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> xpath: //a[contains(text(),'New Contact')]]
+Clicked on: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> xpath: //a[contains(text(),'New Contact')]]
+Trying to click on: [[[[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Dr."]]
+Clicked on: [[[[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Dr."]]
+Sending keys: Seva to element: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> id: first_name]
+Sending keys: Singh to element: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> id: surname]
+Sending keys: Punjab to element: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> name: client_lookup]
+Trying to click on: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> xpath: //input[@type='submit' and @value='Save']]
+Clicked on: [[FirefoxDriver: firefox on mac (e2905026-3cb5-4e41-b268-5d6049e30cb1)] -> xpath: //input[@type='submit' and @value='Save']]
+]]></system-out>
+  </testcase>
+  <testcase name="validateCreateNewContact[Mr., Jatt, Sandhu, Brampton](5)" classname="com.crm.qa.testcases.ContactsPageTest" time="2.35">
+    <system-out><![CDATA[Sending keys: rammiS to element: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> name: username]
+Sending keys: Test@12345 to element: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> name: password]
+Trying to click on: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> xpath: //input[@type='submit']]
+Trying to click on: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> xpath: //a[contains(text(),'Contacts')]]
+Clicked on: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> xpath: //a[contains(text(),'Contacts')]]
+Trying to click on: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> xpath: //a[contains(text(),'New Contact')]]
+Clicked on: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> xpath: //a[contains(text(),'New Contact')]]
+Trying to click on: [[[[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Mr."]]
+Clicked on: [[[[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> name: title]] -> xpath: .//option[normalize-space(.) = "Mr."]]
+Sending keys: Jatt to element: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> id: first_name]
+Sending keys: Sandhu to element: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> id: surname]
+Sending keys: Brampton to element: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> name: client_lookup]
+Trying to click on: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> xpath: //input[@type='submit' and @value='Save']]
+Clicked on: [[FirefoxDriver: firefox on mac (9826edea-0a1b-4aa9-ac04-500bbf98b714)] -> xpath: //input[@type='submit' and @value='Save']]
+]]></system-out>
+  </testcase>
+</testsuite>
